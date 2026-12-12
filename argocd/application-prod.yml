@@ -12,7 +12,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/Bishal67/mySpringProject_8am_07_dec26.git
+    repoURL: https://github.com/Bishal67/mySpringProject_8am_07_dec1226.git
     targetRevision: main
     path: helm/myjavaapp
     helm:
